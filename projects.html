@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Featured software, database, and AI-assisted planning projects by Colby O'Neal.">
+  <title>Projects | Colby O'Neal</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html">Colby O'Neal</a><nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" aria-current="page">Projects</a><a href="contact.html">Contact</a></nav></div></header>
+<main id="main-content">
+  <section class="hero"><div class="container"><p class="eyebrow">Featured Technical Projects</p><h1>Software, data, and AI-assisted planning.</h1><p class="hero-copy">These three projects represent different parts of my technical development. Each required planning, troubleshooting, testing, revision, and clear documentation.</p></div></section>
+
+  <section class="section"><div class="container project-stack">
+    <article class="project-detail" id="alien-invasion">
+      <div class="project-visual"><img src="images/alien-invasion-gameplay.png" alt="Alien Invasion gameplay showing the player ship, alien fleet, score, and lives"></div>
+      <div><p class="eyebrow">Software Development</p><h2>Alien Invasion</h2><p>Alien Invasion is a classic arcade-style game developed in Python using the Pygame library. The project strengthened my understanding of object-oriented programming, event handling, collision detection, and game-state management.</p><p>The program is organized across separate classes and files for the player ship, bullets, aliens, settings, scoring, and game statistics. Features include continuous movement, projectile management, alien fleet behavior, collision detection, scoring, limited lives, and increasing difficulty.</p><ul class="tag-list"><li>Python</li><li>Pygame</li><li>Object-oriented programming</li><li>Collision detection</li><li>Game loops</li><li>Debugging</li></ul><div class="project-actions"><a class="button" href="https://github.com/Colbyeoneal/CSC-121/tree/3a385320e3a82adff9fcfab8857299dde9e11467/Alien_Invasion/Alien_Invasion" target="_blank" rel="noopener noreferrer">View Source on GitHub</a></div></div>
+    </article>
+
+    <article class="project-detail" id="gamematch">
+      <div class="project-visual"><img src="images/gamematch-phpmyadmin.png" alt="GameMatch database tables displayed in phpMyAdmin"></div>
+      <div><p class="eyebrow">Database Design</p><h2>GameMatch</h2><p>GameMatch is a relational database designed for a small video-game recommendation service. It stores games, genres, difficulty levels, platforms, user accounts, ratings, and reviews while supporting comparisons based on the characteristics that shape the playing experience.</p><p>The six-table design uses primary keys, foreign keys, unique constraints, validation rules, and normalization through Third Normal Form. Each user may rate a game only once, while still being able to update that rating later.</p><ul class="tag-list"><li>MySQL</li><li>SQL</li><li>phpMyAdmin</li><li>Normalization</li><li>Constraints</li><li>Transactions</li></ul>
+<pre class="code-sample"><code>START TRANSACTION;
+
+UPDATE ratings
+SET overall_rating = 8,
+    review_text = 'Updated as part of a database test.'
+WHERE user_id = 1 AND game_id = 1;
+
+SELECT rating_id, user_id, game_id,
+       overall_rating, review_text
+FROM ratings
+WHERE user_id = 1 AND game_id = 1;
+
+ROLLBACK;</code></pre>
+      <div class="project-actions"><a class="button" href="https://dbdiagram.io/d/6a6233e5067336e1dedfe015" target="_blank" rel="noopener noreferrer">View ERD</a><a class="button secondary" href="files/GameMatch_Project_Report.pdf" target="_blank">View Project Report</a></div></div>
+    </article>
+
+    <article class="project-detail" id="snacks-atlas">
+      <div class="project-visual"><img src="images/snacks-atlas-revenue.png" alt="Monthly revenue distribution chart from the Snacks Atlas business plan"></div>
+      <div><p class="eyebrow">AI-Assisted Business Planning</p><h2>Snacks Atlas</h2><p>Snacks Atlas is a comprehensive business plan for a hybrid retail and e-commerce company specializing in international snacks and candy. The project combines business analysis, market research, financial forecasting, and AI-assisted content development.</p><p>The completed plan includes an executive summary, product strategy, competitive analysis, operations, marketing, startup costs, monthly revenue estimates, operating expenses, break-even analysis, cash-flow projections, and supporting charts.</p><ul class="tag-list"><li>AI-assisted planning</li><li>Market research</li><li>Financial forecasting</li><li>Business communication</li><li>Data presentation</li><li>Long-form documentation</li></ul><div class="project-actions"><a class="button" href="files/Snacks_Atlas_Business_Plan.pdf" target="_blank">View Business Plan</a></div></div>
+    </article>
+  </div></section>
+</main>
+<footer class="site-footer"><div class="container footer-wrap"><span>&copy; 2026 Colby O'Neal</span><span><a href="files/Colby_ONeal_Resume.pdf">Resume PDF</a></span></div></footer>
+</body>
+</html>
